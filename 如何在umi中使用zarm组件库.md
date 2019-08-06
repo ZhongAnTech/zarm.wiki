@@ -1,6 +1,6 @@
 ## 安装依赖
 ```node
-yarn add babel-plugin-import
+yarn add babel-plugin-import --dev
 yarn add zarm@alpha
 ```
 
