@@ -1,7 +1,7 @@
 ## 安装依赖
 ```node
 yarn add babel-plugin-import --dev
-yarn add zarm@alpha
+yarn add zarm
 ```
 
 ## umi的配置文件中加入babel插件的设置
