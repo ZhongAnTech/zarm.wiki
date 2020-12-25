@@ -1,0 +1,1 @@
+zarm的HD(High Definition)适配方案
